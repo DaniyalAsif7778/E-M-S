@@ -1,0 +1,10 @@
+{
+  "description": "Streamline employee and task management with a modern dashboard offering role-based access, real-time stats, task tracking, and performance analytics.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
